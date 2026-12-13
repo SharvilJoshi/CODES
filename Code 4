@@ -1,0 +1,22 @@
+Given a nonnegative integer n, calculate n! iteratively; handle 0! = 1.
+
+
+
+#include <stdio.h>
+
+int main() {
+    int n;
+    unsigned long long factorial = 1;
+
+    if (scanf("%d", &n) != 1 || n < 0) {
+        return 1;
+    }
+
+    for (int i = 1; i <= n; i++) {
+        factorial *= i;
+    }
+
+    printf("%llu\n", factorial);
+
+    return 0;
+}
