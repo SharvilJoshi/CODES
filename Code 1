@@ -1,0 +1,21 @@
+Read three integers and print the largest, including cases where two or more values are equal.
+
+
+
+#include <iostream>
+#include <algorithm>
+
+int main() {
+    int a, b, c;
+    
+    
+    std::cout << "Enter three integers: ";
+    if (std::cin >> a >> b >> c) 
+{
+        
+        int largest = std::max({a, b, c});
+        std::cout << "Largest: " << largest << std::endl;
+    }
+    
+    return 0;
+}
