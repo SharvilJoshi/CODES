@@ -1,0 +1,20 @@
+Count the characters in a null-terminated string without using a string-length library function.
+
+
+
+
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    char str[] = "Hello World";
+    int count = 0;
+
+    while (str[count] != '\0') {
+        count++;
+    }
+
+    cout << count << endl;
+    return 0;
+}
