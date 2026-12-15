@@ -1,0 +1,26 @@
+Convert Decimal to Binary 
+
+
+#include <stdio.h>
+
+void printBinary(int n) {
+    if (n > 1) {
+        printBinary(n / 2);
+    }
+    printf("%d", n % 2);
+}
+
+int main(void) {
+    int decimal;
+    printf("Enter a non-negative decimal number: ");
+    if (scanf("%d", &decimal) != 1 || decimal < 0) {
+        printf("Please enter a valid non-negative integer.\n");
+        return 1;
+    }
+
+    printf("Binary representation: ");
+    printBinary(decimal);
+    printf("\n");
+
+    return 0;
+}
