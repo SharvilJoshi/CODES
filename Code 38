@@ -1,0 +1,33 @@
+Determine whether a string reads identically forward and backward using the exact character matchin
+
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string s;
+    cout << "Enter a string: ";
+    getline(cin, s);
+
+    int start = 0;
+    int end = s.length() - 1;
+    bool isPalindrome = true;
+
+    while (start < end) {
+        if (s[start] != s[end]) {
+            isPalindrome = false;
+            break;
+        }
+        start++;
+        end--;
+    }
+
+    if (isPalindrome) {
+        cout << "It is a palindrome." << endl;
+    } else {
+        cout << "It is not a palindrome." << endl;
+    }
+
+    return 0;
+}
