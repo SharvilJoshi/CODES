@@ -1,0 +1,25 @@
+Reverse words in string in place 
+
+c++
+#include <iostream>
+#include <string>
+#include <algorithm>
+
+using namespace std;
+
+int main() {
+    string s = "the sky is blue";
+    
+    reverse(s.begin(), s.end());
+
+    int start = 0;
+    for (int i = 0; i <= s.length(); i++) {
+        if (i == s.length() || s[i] == ' ') {
+            reverse(s.begin() + start, s.begin() + i);
+            start = i + 1;
+        }
+    }
+
+    cout << s << endl;
+    return 0;
+}
